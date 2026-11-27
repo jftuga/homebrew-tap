@@ -23,7 +23,7 @@ To upgrade later: `brew upgrade <name>`
 | [gostat](https://github.com/jftuga/gostat) | 1.1.0 | 2025-10-23 | Display and set file timestamps |
 | [ipinfo](https://github.com/jftuga/ipinfo) | 1.3.0 | 2025-04-11 | Return IP address info including geographic location and distance when given IP address, email address, host name or URL |
 | [mac-audio-recorder](https://github.com/jftuga/mac-audio-recorder) | 1.1.0 | 2026-07-27 | Record macOS system audio and microphone to separate tracks |
-| [mac-screen-search](https://github.com/jftuga/mac-screen-search) | 1.5.1 | 2026-11-17 | macOS CLI tool to capture screenshots, perform OCR, and highlight or redact matched text |
+| [mac-screen-search](https://github.com/jftuga/mac-screen-search) | 1.6.0 | 2026-11-27 | macOS CLI tool to capture screenshots, perform OCR, and highlight or redact matched text |
 | [mtool](https://github.com/jftuga/mtool) | 2.0.5 | 2026-02-24 | Swiss army knife CLI utility |
 | [nics](https://github.com/jftuga/nics) | 1.7.0 | 2026-02-28 | nics: Display information about Network Interface Cards (NICs) |
 | [randrange](https://github.com/jftuga/randrange) | 0.3.1 | 2026-02-14 | CLI for computing statistics |
