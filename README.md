@@ -33,5 +33,5 @@ To upgrade later: `brew upgrade <name>`
 | [stats](https://github.com/jftuga/go-stats-calculator) | 1.15.0 | 2026-11-18 | CLI for computing statistics |
 | [swiftswiss](https://github.com/jftuga/swiftswiss) | 0.5.1 | 2026-05-10 | Swiss army knife CLI tool written in Swift using only native Apple frameworks |
 | [timeit](https://github.com/jftuga/timeit) | 1.3.2 | 2024-07-27 | timeit: a CLI tool used to time the duration of the given command |
-| [weblinks](https://github.com/jftuga/weblinks) (cask) | 0.5.0 | 2026-11-27 | self-hosted personal bookmarks page |
+| [weblinks](https://github.com/jftuga/weblinks) (cask) | 0.6.0 | 2026-11-27 | self-hosted personal bookmarks page |
 | [wrapline](https://github.com/jftuga/wrapline) (cask) | 1.1.6 | 2025-10-28 | CLI tool that wraps each line of input with a specified delimiter |
