@@ -4,12 +4,12 @@
 class MacScreenSearch < Formula
   desc "macOS CLI tool to capture screenshots, perform OCR, and highlight or redact matched text"
   homepage "https://github.com/jftuga/mac-screen-search"
-  version "1.5.1"
+  version "1.6.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/jftuga/mac-screen-search/releases/download/v1.5.1/mac-screen-search_v1.5.1.tar.xz"
-      sha256 "2384b3f3df52baf2127bcc6b49afd51443b7410f5d8afcca400587960f46c3ea"
+      url "https://github.com/jftuga/mac-screen-search/releases/download/v1.6.0/mac-screen-search_v1.6.0.tar.xz"
+      sha256 "61251fa47b37af30e7ed15375eb318172e8a7528c802f1282062a856c6fec8df"
 
       define_method(:install) do
         bin.install "mac-screen-search"
