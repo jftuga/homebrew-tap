@@ -6,8 +6,9 @@
 
 Scans formula files in the repository root and cask files in Casks/, extracts each
 package's description, homepage, and version, and renders them as a markdown table
-sorted by name. The "last updated" column is the date of the last git commit that
-touched each package file. Output goes to stdout unless --write is given.
+sorted by name. Each version links to its GitHub release. The "last updated" column is
+the date of the last git commit that touched each package file. Output goes to stdout
+unless --write is given.
 """
 
 import argparse
@@ -54,6 +55,7 @@ class Package:
         last_updated: Date (YYYY-MM-DD) of the last commit touching the file.
         description: Short description from the desc stanza.
         homepage: Project homepage URL.
+        release_url: GitHub release page URL for this version.
         is_cask: True if the package is a cask rather than a formula.
     """
 
@@ -62,6 +64,7 @@ class Package:
     last_updated: str
     description: str
     homepage: str
+    release_url: str
     is_cask: bool
 
 
@@ -113,6 +116,21 @@ def version_from_url(url: str) -> str:
     return match.group(1) if match else ""
 
 
+def release_page_url(url: str, version: str) -> str:
+    """Derive a GitHub release page URL from a release download URL.
+
+    Args:
+        url: A release asset URL, possibly containing Ruby "#{version}" interpolation.
+        version: Version string used to resolve the interpolation.
+
+    Returns:
+        The release page URL, or an empty string if the URL is not a release download.
+    """
+    repo_url, _, asset_path = url.replace("#{version}", version).partition("/releases/download/")
+    tag = asset_path.split("/")[0]
+    return f"{repo_url}/releases/tag/{tag}" if tag else ""
+
+
 def last_commit_date(path: Path) -> str:
     """Return the date of the last git commit that touched a file.
 
@@ -142,14 +160,17 @@ def load_package(path: Path, is_cask: bool) -> Package:
         The parsed Package.
 
     Raises:
-        ValueError: If desc, homepage, or a version cannot be determined.
+        ValueError: If desc, homepage, version, or release URL cannot be determined.
     """
     stanzas = parse_stanzas(path.read_text(encoding="utf-8"))
-    version = stanzas.get("version") or version_from_url(stanzas.get("url", ""))
-    missing = [key for key, value in (("desc", stanzas.get("desc")), ("homepage", stanzas.get("homepage")), ("version", version)) if not value]
+    url = stanzas.get("url", "")
+    version = stanzas.get("version") or version_from_url(url)
+    release_url = release_page_url(url, version)
+    required = {"desc": stanzas.get("desc"), "homepage": stanzas.get("homepage"), "version": version, "release url": release_url}
+    missing = [key for key, value in required.items() if not value]
     if missing:
         raise ValueError(f"{path.relative_to(REPO_ROOT)}: missing {', '.join(missing)}")
-    return Package(name=path.stem, version=version, last_updated=last_commit_date(path), description=stanzas["desc"].strip(), homepage=stanzas["homepage"], is_cask=is_cask)
+    return Package(name=path.stem, version=version, last_updated=last_commit_date(path), description=stanzas["desc"].strip(), homepage=stanzas["homepage"], release_url=release_url, is_cask=is_cask)
 
 
 def collect_packages() -> list[Package]:
@@ -186,7 +207,8 @@ def table_row(pkg: Package) -> str:
     """
     suffix = " (cask)" if pkg.is_cask else ""
     name = f"[{pkg.name}]({pkg.homepage}){suffix}"
-    cells = (name, pkg.version, pkg.last_updated, escape_cell(pkg.description))
+    version = f"[{pkg.version}]({pkg.release_url})"
+    cells = (name, version, pkg.last_updated, escape_cell(pkg.description))
     return "| " + " | ".join(cells) + " |"
 
 
