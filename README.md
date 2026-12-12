@@ -23,7 +23,7 @@ To upgrade later: `brew upgrade <name>`
 | [gostat](https://github.com/jftuga/gostat) | [1.1.0](https://github.com/jftuga/gostat/releases/tag/v1.1.0) | 2025-10-23 | Display and set file timestamps |
 | [ipinfo](https://github.com/jftuga/ipinfo) | [1.3.0](https://github.com/jftuga/ipinfo/releases/tag/v1.3.0) | 2025-04-11 | Return IP address info including geographic location and distance when given IP address, email address, host name or URL |
 | [mac-audio-recorder](https://github.com/jftuga/mac-audio-recorder) | [1.1.1](https://github.com/jftuga/mac-audio-recorder/releases/tag/v1.1.1) | 2026-12-11 | Record macOS system audio and microphone to separate tracks |
-| [mac-screen-search](https://github.com/jftuga/mac-screen-search) | [1.8.0](https://github.com/jftuga/mac-screen-search/releases/tag/v1.8.0) | 2026-11-27 | macOS CLI tool to capture screenshots, perform OCR, and highlight or redact matched text |
+| [mac-screen-search](https://github.com/jftuga/mac-screen-search) | [1.9.0](https://github.com/jftuga/mac-screen-search/releases/tag/v1.9.0) | 2026-12-12 | macOS CLI tool to capture screenshots, perform OCR, and highlight or redact matched text |
 | [mtool](https://github.com/jftuga/mtool) | [2.0.5](https://github.com/jftuga/mtool/releases/tag/v2.0.5) | 2026-02-24 | Swiss army knife CLI utility |
 | [nics](https://github.com/jftuga/nics) | [1.7.0](https://github.com/jftuga/nics/releases/tag/v1.7.0) | 2026-02-28 | nics: Display information about Network Interface Cards (NICs) |
 | [randrange](https://github.com/jftuga/randrange) | [0.4.0](https://github.com/jftuga/randrange/releases/tag/v0.4.0) | 2026-12-12 | CLI random number generator |
