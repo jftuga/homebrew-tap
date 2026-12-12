@@ -26,7 +26,7 @@ To upgrade later: `brew upgrade <name>`
 | [mac-screen-search](https://github.com/jftuga/mac-screen-search) | [1.8.0](https://github.com/jftuga/mac-screen-search/releases/tag/v1.8.0) | 2026-11-27 | macOS CLI tool to capture screenshots, perform OCR, and highlight or redact matched text |
 | [mtool](https://github.com/jftuga/mtool) | [2.0.5](https://github.com/jftuga/mtool/releases/tag/v2.0.5) | 2026-02-24 | Swiss army knife CLI utility |
 | [nics](https://github.com/jftuga/nics) | [1.7.0](https://github.com/jftuga/nics/releases/tag/v1.7.0) | 2026-02-28 | nics: Display information about Network Interface Cards (NICs) |
-| [randrange](https://github.com/jftuga/randrange) | [0.3.1](https://github.com/jftuga/randrange/releases/tag/v0.3.1) | 2026-02-14 | CLI for computing statistics |
+| [randrange](https://github.com/jftuga/randrange) | [0.4.0](https://github.com/jftuga/randrange/releases/tag/v0.4.0) | 2026-12-12 | CLI random number generator |
 | [shotshifter](https://github.com/jftuga/shotshifter) | [0.2.1](https://github.com/jftuga/shotshifter/releases/tag/v0.2.1) | 2026-10-20 | Shift the time axis of dashboard screenshots to another time zone |
 | [sns_publish](https://github.com/jftuga/sns_publish) | [1.2.0](https://github.com/jftuga/sns_publish/releases/tag/v1.2.0) | 2023-11-26 | command line tool to send message or file to AWS SNS topic subscribers |
 | [spotprice](https://github.com/jftuga/spotprice) | [2.0.0](https://github.com/jftuga/spotprice/releases/tag/v2.0.0) | 2023-12-02 | Quickly get AWS spot instance pricing |
