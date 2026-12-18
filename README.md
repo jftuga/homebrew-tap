@@ -17,7 +17,7 @@ To upgrade later: `brew upgrade <name>`
 | [awswho](https://github.com/jftuga/awswho) | [1.0.0](https://github.com/jftuga/awswho/releases/tag/v1.0.0) | 2023-11-24 | Quickly output AWS sts get-caller-identity |
 | [changecase](https://github.com/jftuga/changecase) | [1.4.0](https://github.com/jftuga/changecase/releases/tag/v1.4.0) | 2025-06-20 | convert command line arguments to upper, lower or title case |
 | [chars](https://github.com/jftuga/chars) | [2.7.0](https://github.com/jftuga/chars/releases/tag/v2.7.0) | 2025-05-02 | Determine the end-of-line format, tabs, bom, and nul characters |
-| [dtmate](https://github.com/jftuga/DateTimeMate) | [1.26.0](https://github.com/jftuga/DateTimeMate/releases/tag/v1.26.0) | 2026-12-18 | dtmate: output the difference between date, time or duration |
+| [dtmate](https://github.com/jftuga/DateTimeMate) | [1.26.1](https://github.com/jftuga/DateTimeMate/releases/tag/v1.26.1) | 2026-12-18 | dtmate: output the difference between date, time or duration |
 | [freq](https://github.com/jftuga/freq) | [1.8.2](https://github.com/jftuga/freq/releases/tag/v1.8.2) | 2023-11-24 | Display the frequency of each line in a file or from STDIN |
 | [fstat](https://github.com/jftuga/fstat) | [2.6.13](https://github.com/jftuga/fstat/releases/tag/v2.6.13) | 2024-06-11 | fstat: get info for a list of files across multiple directories |
 | [gostat](https://github.com/jftuga/gostat) | [1.1.0](https://github.com/jftuga/gostat/releases/tag/v1.1.0) | 2025-10-23 | Display and set file timestamps |
