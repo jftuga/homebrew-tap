@@ -5,20 +5,20 @@
 class Dtmate < Formula
   desc "dtmate: output the difference between date, time or duration"
   homepage "https://github.com/jftuga/DateTimeMate"
-  version "1.26.1"
+  version "1.27.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/jftuga/DateTimeMate/releases/download/v1.26.1/DateTimeMate_1.26.1_darwin_amd64.tar.xz"
-      sha256 "7f4ff021b77e8b90944bec2691432b7ba4a46c6ba5bbd0c5f648b00dd676238f"
+      url "https://github.com/jftuga/DateTimeMate/releases/download/v1.27.0/DateTimeMate_1.27.0_darwin_amd64.tar.xz"
+      sha256 "a4bc8b4ef11e2102f0fd4753f252f634eba7a2f45ac27dfc4f942421a74de30f"
 
       define_method(:install) do
         bin.install "dtmate"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/jftuga/DateTimeMate/releases/download/v1.26.1/DateTimeMate_1.26.1_darwin_arm64.tar.xz"
-      sha256 "e596d3d550f18fe3fd7b0531d10accb810b04c115ddfc659cdba0c05e8ae3496"
+      url "https://github.com/jftuga/DateTimeMate/releases/download/v1.27.0/DateTimeMate_1.27.0_darwin_arm64.tar.xz"
+      sha256 "24a961969fdf60af2e1ec61338dfca4082e1d10e7d2421e49a4c454c3f38c434"
 
       define_method(:install) do
         bin.install "dtmate"
@@ -28,15 +28,15 @@ class Dtmate < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/jftuga/DateTimeMate/releases/download/v1.26.1/DateTimeMate_1.26.1_linux_amd64.tar.xz"
-      sha256 "aca076edfb0bdb629fd068a3c84695784717fdc0edb621a67f86848665d89cd5"
+      url "https://github.com/jftuga/DateTimeMate/releases/download/v1.27.0/DateTimeMate_1.27.0_linux_amd64.tar.xz"
+      sha256 "ffff35826b1bf92b4920d30ccad800076daca910741cde106bb86a3345f40fa9"
       define_method(:install) do
         bin.install "dtmate"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/jftuga/DateTimeMate/releases/download/v1.26.1/DateTimeMate_1.26.1_linux_arm64.tar.xz"
-      sha256 "263cec13d27a7c0d543fa399929eb0f41ef1e8914048e7300be87cc474de25e4"
+      url "https://github.com/jftuga/DateTimeMate/releases/download/v1.27.0/DateTimeMate_1.27.0_linux_arm64.tar.xz"
+      sha256 "dd846a7060d142cbea3a7e9bfd2612cd5ee792a6c7c7d3edd69d933ca7d1b3d9"
       define_method(:install) do
         bin.install "dtmate"
       end
