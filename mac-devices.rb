@@ -5,9 +5,9 @@
 class MacDevices < Formula
   desc "List physical and virtual devices, such as cameras, disks and displays"
   homepage "https://github.com/jftuga/mac-devices"
-  url "https://github.com/jftuga/mac-devices/releases/download/v0.4.0/mac-devices_v0.4.0.tar.xz"
-  version "0.4.0"
-  sha256 "4f19b7098fef7460b891c05f952d95b9653667ef902c15d89520598d56566c89"
+  url "https://github.com/jftuga/mac-devices/releases/download/v0.4.1/mac-devices_v0.4.1.tar.xz"
+  version "0.4.1"
+  sha256 "08b92f05e3932db77f5c4e1d0ae8923afa3ce50b5a37e973a70c50cfca1d216b"
   license "MIT"
 
   depends_on arch: :arm64
